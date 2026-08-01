@@ -1,0 +1,73 @@
+body{
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+padding:20px;
+background:pink;
+}
+
+.nav a{
+margin-left:20px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+.home{
+text-align:center;
+padding:80px;
+}
+
+.home button{
+padding:15px 30px;
+background:hotpink;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:30px;
+}
+
+.card{
+background:white;
+padding:20px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+.card img{
+width:200px;
+height:200px;
+object-fit:cover;
+}
+
+.details{
+text-align:center;
+padding:50px;
+}
+
+.details img{
+width:350px;
+height:350px;
+object-fit:cover;
+}
+
+.details button{
+padding:15px 30px;
+background:deeppink;
+color:white;
+border:none;
+font-size:18px;
+cursor:pointer;
+}
